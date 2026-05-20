@@ -1,8 +1,7 @@
-# Local credentials & secrets
 .env
 .env.*
+!.env.example
 
-# Python local environment
 venv/
 env/
 .venv/
@@ -11,5 +10,4 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Operating system files
 .DS_Store
