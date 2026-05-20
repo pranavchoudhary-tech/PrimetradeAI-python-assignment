@@ -1,0 +1,15 @@
+# Local credentials & secrets
+.env
+.env.*
+
+# Python local environment
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store

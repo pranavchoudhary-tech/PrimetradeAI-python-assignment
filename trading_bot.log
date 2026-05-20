@@ -1,0 +1,24 @@
+[2026-05-20 14:12:49,347] DEBUG    [logging_config.py:46]: Logging initialized. File logs directed to: /Users/pranavchoudhary/Hack_Club/Rock_Paper_Scissor/trading_bot/trading_bot.log
+[2026-05-20 14:12:49,347] INFO     [cli.py:324]: Initiating parameter validation...
+[2026-05-20 14:12:49,350] INFO     [cli.py:345]: Submitting order request: MARKET BUY of 0.002 BTCUSDT
+[2026-05-20 14:12:49,351] INFO     [orders.py:50]: Preparing MARKET BUY order for 0.002 BTCUSDT
+[2026-05-20 14:12:49,351] DEBUG    [client.py:115]: Outbound API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: quantity=0.002&recvWindow=5000&side=BUY&symbol=BTCUSDT&timestamp=1779266569351&type=MARKET&signature=a62f8adb64d66f0a5b89d67d0c5cc6eb66c143499e1c79f67b9931b33b8493aa
+[2026-05-20 14:12:49,657] DEBUG    [client.py:206]: [DRY RUN] Simulated Outbound Request query string successfully generated.
+[2026-05-20 14:12:49,657] DEBUG    [client.py:207]: [DRY RUN] Simulated Inbound Response: Status 200 | Body: {'orderId': 1093687064, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'dry_run_1779266569', 'price': '0.00', 'avgPrice': '62694.12', 'origQty': '0.002', 'executedQty': '0.002', 'cumQty': '0.002', 'cumQuote': '125.38824', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'updateTime': 1779266569656}
+[2026-05-20 14:12:49,660] INFO     [cli.py:359]: Order successfully placed. OrderID: 1093687064
+[2026-05-20 14:28:13,474] DEBUG    [logging_config.py:46]: Logging initialized. File logs directed to: /Users/pranavchoudhary/Hack_Club/Rock_Paper_Scissor/trading_bot/trading_bot.log
+[2026-05-20 14:28:13,474] INFO     [cli.py:324]: Initiating parameter validation...
+[2026-05-20 14:28:13,477] INFO     [cli.py:345]: Submitting order request: LIMIT SELL of 0.002 BTCUSDT @ 95000.0
+[2026-05-20 14:28:13,477] INFO     [orders.py:63]: Preparing LIMIT SELL order for 0.002 BTCUSDT at price 95000.0
+[2026-05-20 14:28:13,478] DEBUG    [client.py:115]: Outbound API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: price=95000.0&quantity=0.002&recvWindow=5000&side=SELL&symbol=BTCUSDT&timeInForce=GTC&timestamp=1779267493478&type=LIMIT&signature=7046da9c82af941cb19d65db5447f6d61692517c29e72647aab1942fb319646e
+[2026-05-20 14:28:13,783] DEBUG    [client.py:206]: [DRY RUN] Simulated Outbound Request query string successfully generated.
+[2026-05-20 14:28:13,783] DEBUG    [client.py:207]: [DRY RUN] Simulated Inbound Response: Status 200 | Body: {'orderId': 6826595779, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'dry_run_1779267493', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.00', 'cumQty': '0.00', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'updateTime': 1779267493783}
+[2026-05-20 14:28:13,786] INFO     [cli.py:359]: Order successfully placed. OrderID: 6826595779
+[2026-05-20 14:29:45,928] DEBUG    [logging_config.py:46]: Logging initialized. File logs directed to: /Users/pranavchoudhary/Hack_Club/Rock_Paper_Scissor/trading_bot/trading_bot.log
+[2026-05-20 14:29:45,929] INFO     [cli.py:324]: Initiating parameter validation...
+[2026-05-20 14:29:45,931] INFO     [cli.py:345]: Submitting order request: STOP_MARKET SELL of 0.002 BTCUSDT (Trigger @ 59000.0)
+[2026-05-20 14:29:45,932] INFO     [orders.py:80]: Preparing STOP_MARKET SELL trigger order for 0.002 BTCUSDT at stopPrice 59000.0
+[2026-05-20 14:29:45,932] DEBUG    [client.py:115]: Outbound API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: quantity=0.002&recvWindow=5000&side=SELL&stopPrice=59000.0&symbol=BTCUSDT&timestamp=1779267585932&type=STOP_MARKET&signature=2eeade7d99e015f13493965b1a90c119e86e922cf81a5aced316ac32da25c6aa
+[2026-05-20 14:29:46,237] DEBUG    [client.py:206]: [DRY RUN] Simulated Outbound Request query string successfully generated.
+[2026-05-20 14:29:46,238] DEBUG    [client.py:207]: [DRY RUN] Simulated Inbound Response: Status 200 | Body: {'orderId': 1696497203, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'dry_run_1779267586', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.00', 'cumQty': '0.00', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'STOP_MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '59000.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'STOP_MARKET', 'updateTime': 1779267586237}
+[2026-05-20 14:29:46,241] INFO     [cli.py:359]: Order successfully placed. OrderID: 1696497203
